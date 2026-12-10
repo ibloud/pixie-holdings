@@ -2,17 +2,16 @@
 
 Scope: this repository. PIXIE business-facing, command-led review surface; Made Sick owns community joining, Creator OS prepares work.
 
-Before work, explicitly read the [shared ecosystem instructions](https://github.com/ibloud/ibloud.github.io/blob/docs/agent-design-continuity/docs/ECOSYSTEM_INSTRUCTIONS.md)
+Before work, explicitly read the [shared ecosystem instructions](https://github.com/ibloud/ibloud.github.io/blob/main/docs/ECOSYSTEM_INSTRUCTIONS.md)
 (or `docs/ECOSYSTEM_INSTRUCTIONS.md` in a locally available `ibloud/ibloud.github.io` checkout),
 then the local sources below and any applicable nested `AGENTS.md`.
-A link does not automatically load or inherit instructions. The shared file is under
-review in portfolio PR #59; it is not yet a merged production record. If unavailable,
+A link does not automatically load or inherit instructions. The shared file is on main following the merge of portfolio PR #59. If unavailable,
 identify the gap and stop only work dependent on it; do not fabricate its contents.
 Local security, privacy, canon, license, tests and release authority remain local.
 
 ## Local essentials and sources
 
-Keep approved sigil, ethnic/multicultural representation, public/styles.css and existing source/rights disclosures. No private report, DID or consent flag in navigation URLs; no automatic ingestion/shared account claim. Earlier PR #60 privacy work remains separate from design. Preview and owner release gates below remain binding.
+Keep approved sigil, ethnic/multicultural representation, public/styles.css and existing source/rights disclosures. No private report, DID or consent flag in navigation URLs; no automatic ingestion/shared account claim. Merged PR #60 privacy protections remain separate from design. Preview and owner release gates below remain binding.
 
 Read: [README.md](README.md), [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [docs/BRAND_GUIDELINES.md](docs/BRAND_GUIDELINES.md).
 Inspect existing changes, open issues/PRs and unpublished work before creating a duplicate.
@@ -52,7 +51,7 @@ https://github.com/ibloud/ibloud.github.io/blob/main/docs/ECOSYSTEM_ARCHITECTURE
 
 Holdings is PIXIE’s business-facing, command-led review surface for people inspecting the results of Creator OS work on the Atmosphere. Made-Sick is the existing community/join destination. This direction does not establish connected report ingestion, an installed CLI, shared accounts or automatic publication.
 
-- Reuse current work; inspect open PRs and unpublished changes first. Privacy correction PR #60 remains a separate assignment. Do not merge it into design work or restore URL-driven participant onboarding.
+- Reuse current work; inspect open PRs and unpublished changes first. Privacy correction PR #60 is merged; preserve its protections. Do not merge it into design work or restore URL-driven participant onboarding.
 - One authoritative stylesheet: public/styles.css. Tokens and shared components precede narrow, justified surface exceptions. No HTML style blocks, injected style blocks, copied themes or static style attributes. Runtime window position, visibility and canvas geometry may remain JS-controlled; they must not define typography, colors or component themes.
 - Adapt Material 3 roles and accessibility principles to the approved PIXIE palette. Normal heading tracking, readable line height, paired text/surface contrast, balanced gutters, semantic labels and visible keyboard focus take priority over visual effects.
 - Onboarding demonstrates one useful result, its evidence and an explicit next action. Disclose sample data before interaction. Keep source, rights, permission and uncertainty attached. Do not substitute market quotes for creative/business outcomes.
