@@ -159,3 +159,16 @@ introduced. A compatible API shape is not verified provider acceptance.
 ## Adaptive participation and repair research — 15 November 2026
 
 Existing sample console and discovery sections now explain adaptive work and the fictional teenage instrument case. No live AI provider, purchase, funding determination, contact or data collection is added. Resource ownership stays with Made-Sick; Training owns lessons and Device Stewardship owns hardware safety. Source/date/uncertainty travel with the guidance. Buttons focus the existing result region; table containment uses only public/styles.css. Approved assets, ethnic representation, single persistent launcher and PR #60 protections are preserved. Professional work is distinguished from voluntary learning and playtesting; movement-data consent is separate from public participation.
+
+
+## Organizational support and financial-status disclosure — 22 November 2026
+
+The Holdings landing page now exposes the four owner-designated Loptr Lab support routes as optional ways to sustain shared work. They are not Holdings or Mayhem access tiers, contributor ranks, governance privileges, or a claim that PIXIE Holdings is a formed legal holding company. Platform-specific terms remain at each provider. The linked funding/status record distinguishes intended use from verified receipts, accounting, entity formation, and tax reporting. No private payment accounts, tax records, or bank records are represented as inspected. The public page uses the existing discovery-card presentation and preserves the shared stylesheet and responsive layout.
+
+## Collective production research — review 18 November 2026
+
+Adds a sourced collective-production and full-cost review section to the existing landing, with a navigation anchor. NOT A TOY is a creative collective; provider descriptions are attributed and no identities are inferred from a photo. Made-Sick retains resource ownership and 50 Ways retains the learning exercise. Related additions are labelled pending release. No new console commands, intake, contact, purchase, artwork, CSS, dependencies or automatic cross-site handoff. The remote studio and zero-additional-cash direction remains; unknown costs are not zero. Source checks, tests, preview readiness and physical-device acceptance remain separate.
+
+## Community sustainability alignment — review 10 December 2026
+
+PR #70 is extended in place on the current main baseline, preserving the November funding disclosure and existing desktop, launcher, privacy and single stylesheet. The landing links to Mayhem as the authority for participation and financial planning, adds full-cost, shortfall, asset reuse and decision evidence review, and distinguishes planning from verified financials. No duplicated tier schedule, membership, new governance, account or runtime is created. Mayhem's public disclosure says GitHub Sponsors is unavailable; Holdings does not assert provider approval. Issue #74 remains open; no private records inspected. Existing accessibility and release gates apply.
