@@ -1,17 +1,17 @@
 # Loptr Lab organizational support and financial-status record
 
-**Status date:** 22 November 2026  
+**Status date:** 22 November 2026; availability clarification 10 December 2026  
 **Purpose:** distinguish the support routes people can use from legal-entity status, accounting records, and project-specific commercial agreements.
 
 This is an evidence and operating-boundary document, not a financial statement, tax return, audit, legal opinion, charitable solicitation registration, or confirmation of any entity's formation.
 
 ## Current support routes
 
-Loptr Lab accepts optional organizational support through these owner-designated destinations:
+Loptr Lab identifies the following optional organizational support destinations. Availability is distinct from legal recipient verification:
 
 - [Buy Me a Coffee](https://buymeacoffee.com/loptrlab)
 - [Patreon](https://www.patreon.com/LoptrLab/)
-- [GitHub Sponsors](https://github.com/sponsors/ibloud)
+- GitHub Sponsors — not available according to the [Mayhem public support disclosure](https://loptrlab.com/mayhem/) (read 10 December 2026); provider approval not independently verified. Retain historical destination for issue #74 evidence review.
 - [PayPal.me/ibloud](https://paypal.me/ibloud)
 
 Each platform controls its own available payment options, tier names, amounts, fees, terms, and any displayed benefits. The current platform configuration is the source for those details; this document does not invent a unified price list or promise platform benefits that have not been checked.
