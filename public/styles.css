@@ -709,3 +709,38 @@ html[data-holdings-surface="index"] .table-wrap table{width:100%;border-collapse
 html[data-holdings-surface="index"] .table-wrap th,html[data-holdings-surface="index"] .table-wrap td{padding:.75rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--pixie-outline,#405661);overflow-wrap:anywhere}
 html[data-holdings-surface="index"] #review-output:focus-visible{outline:3px solid var(--pixie-focus,#a9e2e5);outline-offset:4px}
 html[data-holdings-surface="index"] #adaptive-work button,html[data-holdings-surface="index"] #hardware-creator button{font:inherit;font-weight:650}
+
+/* Financial records: shared business/index surface, scoped desk components only. */
+.financial-records .finance-hero{align-items:center}
+.financial-records .finance-art{margin:0;min-width:0}
+.financial-records .finance-art img{width:100%;height:auto;display:block;object-fit:contain;border:1px solid var(--pixie-accent);border-radius:.7rem}
+.financial-records .finance-art figcaption{font-size:.95rem;color:var(--pixie-text);margin-top:.6rem;line-height:1.5}
+.financial-records .finance-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-block:1.25rem}
+.financial-records .finance-cards .discovery-card{margin:0;background:#162a35;min-width:0}
+.financial-records .finance-card-code{display:block;color:var(--pixie-accent);font:700 .9rem/1.4 ui-monospace,monospace;letter-spacing:.08em}
+.financial-records .finance-control{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin-block:1.5rem}
+.financial-records .finance-control label{font-weight:700}
+.financial-records select{font:inherit;color:var(--pixie-text);background:#152a35;min-height:48px;max-width:100%;border:1px solid var(--pixie-accent);border-radius:.5rem;padding:.5rem 1rem}
+.financial-records .finance-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-block:1.25rem}
+.financial-records .finance-metric{display:flex;min-width:0;flex-direction:column;gap:.5rem;background:#152a35;border:1px solid #607581;border-radius:.75rem;padding:1rem;overflow-wrap:break-word}
+.financial-records .finance-metric strong{font-size:clamp(1.25rem,2.4vw,1.9rem);color:var(--pixie-accent);font-variant-numeric:tabular-nums}
+.financial-records .finance-choice{margin-block:2rem;border-left:3px solid var(--pixie-accent);padding-inline-start:1rem}
+.financial-records [data-finance-decision][aria-pressed="true"]{outline:3px solid var(--pixie-focus);outline-offset:3px}
+.financial-records .finance-table{max-width:100%;border:1px solid #607581;border-radius:.7rem;margin-block:1rem}
+.financial-records .finance-table table{width:100%;min-width:56rem;font-variant-numeric:tabular-nums}
+.financial-records .finance-table th,.financial-records .finance-table td{padding:.8rem;vertical-align:top;text-align:left;min-width:7rem}
+.financial-records .finance-table th:first-child{min-width:8.5rem}
+.financial-records .finance-table th{color:var(--pixie-focus)}
+.financial-records caption{padding:.8rem;text-align:left;font-weight:700;color:var(--pixie-text)}
+.financial-records .finance-statement-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.financial-records .finance-statement-grid .discovery-card{margin:0;min-width:0;background:#152a35}
+.financial-records .finance-statement table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.financial-records .finance-statement th,.financial-records .finance-statement td{padding:.6rem .3rem;text-align:left;border-bottom:1px solid #607581}
+.financial-records .finance-statement td{text-align:right;white-space:nowrap}
+.financial-records .finance-statement tr:last-child{font-weight:700;color:var(--pixie-accent)}
+.financial-records .finance-details{margin-block:1rem;border-top:1px solid #607581}
+.financial-records .finance-footer{padding:2rem 0 3rem;border-top:1px solid #607581;color:var(--pixie-text)}
+@media(max-width:960px){.financial-records .finance-cards,.financial-records .finance-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.financial-records .finance-cards,.financial-records .finance-metrics,.financial-records .finance-statement-grid{grid-template-columns:1fr}.financial-records .finance-choice{padding-inline-start:.75rem}.financial-records .finance-statement{padding:.85rem}.financial-records .finance-statement th{max-width:100%;overflow-wrap:anywhere}.financial-records .finance-statement td{white-space:normal}}
+html[data-holdings-surface="index"] .financial-records .finance-hero{align-items:center}
+.financial-records .business-actions button{font:inherit;font-weight:650;cursor:pointer;max-width:100%;white-space:normal}

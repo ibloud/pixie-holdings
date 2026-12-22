@@ -111,3 +111,7 @@ The coordinated concept has three distinct ownership planes:
 
 Every registry entry records provenance, discovery/last-checked dates, confidence, capabilities, compatibility, and validation status. Use **Discovered → Evaluated → Verified → Adapter available → User connected** without collapsing states. No integration/hardware support is claimed until tested.
 
+
+## Stewardship desk — financial records review
+
+The proposed [financial records lab](docs/FINANCIAL-RECORDS-LAB.md) links existing ecosystem workstreams to a fictional, balanced production journal, cash timing, cost-center register and waterfall. It reuses the Anti-Gekko game premise and original market artwork. The separate actual entity and receipt review remains open under issue #74; no private records or account connections are in this public fixture.

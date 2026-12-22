@@ -76,3 +76,7 @@ B2B game partnerships, licensed editions, commissions, distribution, and royalty
 - [PIXIE Holdings](https://holdings.loptrlab.com/)
 
 Independent legal and tax review remains pending. Update this record only when source evidence changes; preserve prior status and effective dates.
+
+## Educational reconciliation — 22 December 2026
+
+The proposed [Financial records lab](FINANCIAL-RECORDS-LAB.md) demonstrates a synthetic project register, 12-month cash plan, double-entry fixture, receipts waterfall, trial balance and illustrative statements. It does not establish actual financial balances or legal entities and does not complete issue #74. Private provider exports and actual books stay in access-controlled records; no real records were used in the site fixture.
