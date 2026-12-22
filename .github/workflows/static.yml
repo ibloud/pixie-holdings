@@ -9,19 +9,20 @@ on:
 
 permissions:
   contents: read
+  actions: read
+  pages: write
+  id-token: write
 
 concurrency:
   group: "pages"
   cancel-in-progress: true
 
 jobs:
-  build:
-    permissions:
-      contents: read
-      pages: read
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
-    outputs:
-      artifact_name: ${{ steps.artifact.outputs.name }}
     env:
       FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
       FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
@@ -35,8 +36,8 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v6
 
-      # A whole-run retry uploads a different name; a deploy-only retry uses
-      # the completed build's output, so it does not create a second artifact.
+      # A retry uploads a different name rather than duplicating the
+      # prior attempt's artifact.
       - name: Name Pages artifact
         id: artifact
         run: echo "name=github-pages-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" >> "$GITHUB_OUTPUT"
@@ -47,24 +48,12 @@ jobs:
           name: ${{ steps.artifact.outputs.name }}
           path: './public'
 
-  deploy:
-    needs: build
-    permissions:
-      actions: read
-      contents: read
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    steps:
       # Artifact upload can complete before the API lists it. Wait for exactly
       # one current artifact instead of repeatedly uploading the same package.
       - name: Verify Pages artifact is visible
         env:
           GH_TOKEN: ${{ github.token }}
-          PAGES_ARTIFACT: ${{ needs.build.outputs.artifact_name }}
+          PAGES_ARTIFACT: ${{ steps.artifact.outputs.name }}
         run: |
           set -euo pipefail
           test -n "$PAGES_ARTIFACT"
@@ -82,11 +71,11 @@ jobs:
             fi
             if [[ "$attempt" -lt 6 ]]; then sleep 10; fi
           done
-          echo "::error::Pages artifact $PAGES_ARTIFACT is not visible yet; retry only the deploy job."
+          echo "::error::Pages artifact $PAGES_ARTIFACT is not visible yet; retry with the corrected workflow."
           exit 1
 
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
         with:
-          artifact_name: ${{ needs.build.outputs.artifact_name }}
+          artifact_name: ${{ steps.artifact.outputs.name }}
