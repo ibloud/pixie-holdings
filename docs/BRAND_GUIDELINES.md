@@ -205,3 +205,12 @@ Before owner release, visually check closed/open, selected-page, keyboard and
 200% zoom reflow at 320, 768, 1024 and 1440 CSS pixels. Do not treat source
 checks or a successful deployment as visual acceptance. Physical iPad and
 VoiceOver remain separate tester work.
+
+Local Chromium review of the corrected sources: both business pages at 320,
+600, 768, 1024, 1363 and 1440 CSS px (12 rendered checks) had no document-level
+horizontal overflow. Keyboard Enter opened and closed the resource disclosure;
+all seven links and four primary links remained within the viewport with 48px
+targets. At 1363px the corrected closed header measured 85px, down from the
+observed live 134px. At 320px it uses two link columns and a full-width disclosure.
+The native closed state also explicitly removes the panel from layout in the
+shared stylesheet. No physical device or protected deployment was exercised.

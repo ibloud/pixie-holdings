@@ -613,6 +613,7 @@ html[data-holdings-surface="index"] .business-nav-more{min-width:0}
 html[data-holdings-surface="index"] .business-nav-more>summary{min-height:48px;align-content:center;color:var(--cyan);font-size:1rem;cursor:pointer;padding-inline:.75rem;border:1px solid var(--line);border-radius:.55rem}
 html[data-holdings-surface="index"] .business-nav-more[open]>summary{color:var(--paper);border-color:var(--lime)}
 html[data-holdings-surface="index"] .business-nav-resources{position:absolute;z-index:30;inset-inline-end:0;top:100%;width:min(100%,32rem);padding:.75rem;background:var(--panel);border:1px solid var(--line);border-radius:.6rem;box-shadow:0 .5rem 1.4rem #0007}
+html[data-holdings-surface="index"] .business-nav-more:not([open]) .business-nav-resources{display:none}
 html[data-holdings-surface="index"] .business-nav-more[open] .business-nav-resources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.25rem .75rem}
 html[data-holdings-surface="index"] .business-nav-resources a{padding-inline:.5rem}
 html[data-holdings-surface="index"] .business-header nav a[aria-current="page"]{color:var(--lime);font-weight:700;text-decoration-thickness:2px}

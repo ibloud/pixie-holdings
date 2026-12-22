@@ -32,6 +32,7 @@ test('shared CSS has nav reflow and no page-local stylesheet', async () => {
     assert.doesNotMatch(page,/<style\b|\sstyle=/i);
   }
   assert.match(css,/\.business-header>\.business-wrap\{min-height:5rem;display:grid;grid-template-columns:auto minmax\(0,1fr\)/);
+  assert.match(css,/\.business-nav-more:not\(\[open\]\) \.business-nav-resources\{display:none\}/);
   assert.match(css,/\.business-nav-more>summary\{min-height:48px/);
   assert.match(css,/\.business-header nav a\{min-height:48px/);
   assert.match(css,/@media\(max-width:600px\).*\.business-nav\{display:grid;grid-template-columns:repeat\(2,minmax\(0,1fr\)\)/);
