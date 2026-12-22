@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -35,11 +36,46 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v6
 
+      # A retry uploads a different name rather than duplicating the
+      # prior attempt's artifact.
+      - name: Name Pages artifact
+        id: artifact
+        run: echo "name=github-pages-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" >> "$GITHUB_OUTPUT"
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
+          name: ${{ steps.artifact.outputs.name }}
           path: './public'
+
+      # Artifact upload can complete before the API lists it. Wait for exactly
+      # one current artifact instead of repeatedly uploading the same package.
+      - name: Verify Pages artifact is visible
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PAGES_ARTIFACT: ${{ steps.artifact.outputs.name }}
+        run: |
+          set -euo pipefail
+          test -n "$PAGES_ARTIFACT"
+          for attempt in {1..6}; do
+            if count=$(gh api --method GET "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" \
+              -f name="$PAGES_ARTIFACT" --jq '[.artifacts[] | select(.expired == false)] | length'); then
+              if [[ "$count" == 1 ]]; then
+                echo "Verified $PAGES_ARTIFACT"
+                exit 0
+              fi
+              if [[ "$count" -gt 1 ]]; then
+                echo "::error::Duplicate Pages artifacts for $PAGES_ARTIFACT"
+                exit 1
+              fi
+            fi
+            if [[ "$attempt" -lt 6 ]]; then sleep 10; fi
+          done
+          echo "::error::Pages artifact $PAGES_ARTIFACT is not visible yet; retry with the corrected workflow."
+          exit 1
 
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ steps.artifact.outputs.name }}

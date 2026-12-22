@@ -69,6 +69,24 @@ The Holdings market surface uses server-side provider credentials for external r
 
 Set keys in deployment secrets; never commit them or place them in browser code. External records are `referenceOnly: true` and cannot mutate synthetic game state.
 
+## GitHub Pages deployment
+
+The public site is built from `public/`, including the generated market snapshot.
+The [Pages workflow](.github/workflows/static.yml) uploads one run-attempt-specific
+artifact, verifies it is visible before deploying, and passes the exact name to
+the deployment action. The existing job and environment are preserved, including
+market-data secret scope. This follows the
+[GitHub Pages custom workflow guidance](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+
+If the artifact is temporarily unavailable after the bounded visibility check,
+retry the corrected workflow; the new run attempt uses a distinct artifact name. Do not retry an old single-job workflow if it already uploaded an
+artifact: the duplicate-name failure can prevent publication. See the
+[December 22 deployment incident](https://github.com/ibloud/pixie-holdings/actions/runs/51120328010).
+The existing scheduled refresh remains in place. Confirm the current Pages run
+and the actual public URL before reporting a release; green application CI does
+not prove publication. Never change DNS, provider credentials, or the site design
+to work around an artifact error.
+
 ## Alexa+ MCP
 
 The server implements the MCP JSON-RPC surface needed for the prototype: `initialize`, `tools/list`, and `tools/call`. Tools include `list_holdings`, `evaluate_allocation`, `preview_file_action`, `prepare_media_package`, and `prepare_public_receipt`. Receipts are previews only; they do not publish, spend, order, diagnose, or transmit private information.
