@@ -16,7 +16,7 @@ Use Material 3 foundations for color roles, typography hierarchy, states, shape 
 
 ## One presentation authority
 
-public/styles.css is the only main stylesheet for all eight public HTML surfaces. Legacy page rules are explicitly scoped by html[data-holdings-surface] while keeping existing route behavior. Shared onboarding components use the approved palette. The page attributes select a surface, not a competing user theme.
+public/styles.css is the only main stylesheet for all public HTML surfaces. Legacy page rules are explicitly scoped by html[data-holdings-surface] while keeping existing route behavior. Shared onboarding components use the approved palette. The page attributes select a surface, not a competing user theme.
 
 Static style attributes, page style blocks and injected style blocks have been consolidated. JS may control window position, open state and canvas sizing; these are interaction geometry, not alternate design systems. Future work must first reuse semantic tokens and components, then add only the smallest justified surface exception. Legacy hard-coded colors and type remain migration debt inside the same file; consolidation is not a claim of full brand harmonization.
 
@@ -172,3 +172,45 @@ Adds a sourced collective-production and full-cost review section to the existin
 ## Community sustainability alignment — review 10 December 2026
 
 PR #70 is extended in place on the current main baseline, preserving the November funding disclosure and existing desktop, launcher, privacy and single stylesheet. The landing links to Mayhem as the authority for participation and financial planning, adds full-cost, shortfall, asset reuse and decision evidence review, and distinguishes planning from verified financials. No duplicated tier schedule, membership, new governance, account or runtime is created. Mayhem's public disclosure says GitHub Sponsors is unavailable; Holdings does not assert provider approval. Issue #74 remains open; no private records inspected. Existing accessibility and release gates apply.
+
+## Financial-records review — 22 December 2026
+The Stewardship Desk restores the original market-game question: does the decision protect a creator and the people who made the work, or turn their gift into collateral? Wall Street's Gekko, House of Lies' Marty Kaan and American Psycho's status performance are dramatic counterexamples, not aspirational casting. Cite actors and official sources as commentary; do not copy their imagery, logos or likenesses. Reuse the existing market-floor artwork without cropping or recoloring. The index-scoped page extends the approved midnight/parchment/gold/teal palette, uses public/styles.css only, one persistent PIXIE launcher, and the shared business navigation with a financial-records entry. Use semantic tables (local scroll only), 48px controls, readable status text and no autoplay. Separate fictional USD figures from actual accounting; preserve issue #74 evidence boundaries. No payment, collection, identity data, publication or live business action occurs here. See [Financial records lab](FINANCIAL-RECORDS-LAB.md).
+
+### Shared business navigation — correction, 22 December 2026
+
+The 1363px live landing had a 134px-tall header: the brand occupied its own
+line and ten peer links filled a second line. Adding another peer link in the
+financial-records draft would increase wrapping. The cause is the shared
+header's unbounded wrapping and flat information hierarchy, not a second
+stylesheet.
+
+Both business pages use the same ordered links and native **Review resources**
+disclosure. Review, Financial records, Projects and Join Made-Sick stay visible;
+Evidence, PIXIE journey, Legal & Rights, Adaptive work, Hardware, Production
+costs and Sustainability remain under the disclosure. Keep the landing anchors
+root-relative so they also work from the financial-records page. Mark the
+current page, not a guessed state. The native summary works without scripting.
+
+Maintain the existing site gutter and one `public/styles.css` authority. The
+wide header has a compact brand/navigation row; at 960px and below the brand
+and navigation stack. At 600px and below use two equal navigation columns with
+the resources disclosure on its own full-width row. Never hide the navigation
+or remove existing destinations to make it fit. Links and summary have at least
+48px targets and visible keyboard focus. The resource panel opens within the
+site gutter; on narrow screens it expands in the page flow.
+
+For each new business route update both headers together, verify all local
+anchors, keep one stylesheet, and run the navigation parity regression test.
+Before owner release, visually check closed/open, selected-page, keyboard and
+200% zoom reflow at 320, 768, 1024 and 1440 CSS pixels. Do not treat source
+checks or a successful deployment as visual acceptance. Physical iPad and
+VoiceOver remain separate tester work.
+
+Local Chromium review of the corrected sources: both business pages at 320,
+600, 768, 1024, 1363 and 1440 CSS px (12 rendered checks) had no document-level
+horizontal overflow. Keyboard Enter opened and closed the resource disclosure;
+all seven links and four primary links remained within the viewport with 48px
+targets. At 1363px the corrected closed header measured 85px, down from the
+observed live 134px. At 320px it uses two link columns and a full-width disclosure.
+The native closed state also explicitly removes the panel from layout in the
+shared stylesheet. No physical device or protected deployment was exercised.
