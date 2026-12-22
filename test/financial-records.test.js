@@ -35,3 +35,16 @@ test('invalid scenario rejected, only fixture, no real records or persistent sto
   assert.doesNotMatch(ui,/\b(fetch|localStorage|sessionStorage|XMLHttpRequest)\b/);
   assert.match(ui,/FICTIONAL ONLY — NOT ACTUAL RECORDS/);
 });
+
+test('historical expenditure and opportunity evidence are visibly distinct from simulated journal',async()=>{
+  const html=await readFile(new URL('../public/financial-records.html',import.meta.url),'utf8');
+  const historical=html.match(/<section id="reported-expenses"[^>]*>[\s\S]*?<\/section>/)[0];
+  const routes=html.match(/<section id="earned-income"[^>]*>[\s\S]*?<\/section>/)[0];
+  for (const value of ['$867.31','$633','$234.31','$215.33','£630.55','$60','$449.64']) assert.ok(historical.includes(value),value);
+  assert.equal(86731-63300+21533,44964);
+  assert.match(historical,/Keep them out of the fictional journal/);
+  assert.match(historical,/https:\/\/ibloud.github.io\/provenance\//);
+  assert.match(routes,/not a verified receipt/);
+  assert.match(routes,/No patient record/);
+  assert.equal(simulate('Base').yearBudget,510000);
+});

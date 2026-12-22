@@ -23,3 +23,19 @@ The financial-records page is a no-login, no-write review lab. Select a scenario
 4. Produce only non-sensitive evidence-qualified summaries after counsel/accountant review and owner release. Public records never carry PII, bank statements, actual contracts or private books. [IRS Pub 583](https://www.irs.gov/publications/p583) is an educational recordkeeping reference, not a determination of legal/tax status.
 
 Existing [50 Ways financial waterfall](https://50ways.loptrlab.com/docs/financial-waterfall-and-cash-timing.html) is the economic planning reference; the open [#78](https://github.com/ibloud/pixie-holdings/pull/78) hosted-play research is a separate documentation review. [ATM developer docs](https://atmosphere.money/docs) currently describe closed beta, not integrated finance. [EVEN rights guidance](https://studio.even.biz/help/articles/is-publishing-covered-or-do-we-need-additional-licenses) depends on its agreement; no game sync is inferred.
+
+## Historical public evidence and revenue routes — 22 December 2026
+
+Source: [Provenance public case](https://ibloud.github.io/provenance/) ([source revision](https://github.com/ibloud/ibloud.github.io/blob/e9f4fe16cfd36ca352acf3f9f3be82900f1f9282/provenance/index.html)); the original case discloses owner-supplied information, not inspected raw records. Preserve the original dollar notation and GBP, not a converted common-currency total. Keep the rows out of the fictional journal, recoupment bases and opening balance.
+
+| Workstream | Previously reported | Next evidence |
+| --- | --- | --- |
+| PLAY / Mayhem production art | Fiverr $867.31 charge, $633 refund, $234.31 net | private charge/refund match and deliverable acceptance |
+| PLAY / Mayhem samples | $215.33 Printful | receipt and sample assessment |
+| PLAY / illustrator | £630.55 | payee, deliverable allocation, overlap and currency |
+| PLAY / Veiled Dominion | $60 OpenAI on first build | receipt and separate game allocation |
+| PLAY / development vendor | refund reported, amount/posting unknown | private reconciliation; no amount entered |
+
+Mayhem dollar-denoted net plus samples = $449.64; separate game cost $60. The illustration payment cannot safely be combined with those dollar-denoted items. AI scope options of $2,000, $4,400 and $5,500 are estimates only. No totals for full historical expenditure or actual revenue are established.
+
+The page's earned-income register connects each potential income type to the existing project and the required contract/receipt evidence. Existing support URLs remain optional; no actual deposits, signed partnerships or legal recipient established. Deck listing was retrievable 22 December 2026, but web page text included both add-to-cart and a stopped-selling message; no checkout claim. Publicly reported listing price and printer examples are not net profit or spend. The $0 companion guide is not revenue. ATM developer documentation remains closed beta. Keep public figures separate from synthetic forecasts and private bills. For pre-production, use the native ScreenWeaver quote/cap before spending, preserve original IDs and versions, and evaluate cost and time change against approved baseline. An in-house gate is proposed; studio-wide restrictions require vendor cooperation. No private project, contractual rates or names are published. See [ScreenWeaver Academy](https://www.screenweaver.ai/academy/learn/credits-and-plans), [Pitch My Project](https://www.pitchmyproject.com/), [AT Protocol repositories](https://atproto.com/specs/repository). No new paid generation or connection.
