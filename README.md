@@ -23,6 +23,8 @@ Owner-designated support destinations include [Buy Me a Coffee](https://buymeaco
 
 The business-facing landing includes a community sustainability review: cost coverage, shortfalls, asset reuse, decision accountability and evidence status. It references Mayhem rather than duplicating a membership or financial model. It does not establish actual receipts, a budget, valuations or a legal ownership structure.
 
+The [Mayhem business-model research white paper](docs/MAYHEM-BUSINESS-MODEL-RESEARCH.md) sets out a proposed hosted DUET test, its illustrative costs, and separate grant and investment readiness criteria. It is not a funding offer or a record of sales.
+
 **Open-source prototype created for the Build, Ship, Shape: Amazon Developer Hackathon.**
 
 PIXIE Holdings is an accessible portfolio-economics game. The player stewards three fictionalized Loptr Lab holdings while balancing cash, human capacity, accessibility, rights, trust, and system pressure.
