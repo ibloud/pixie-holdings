@@ -80,6 +80,40 @@ buyers the team can actually serve, booking frequency and validated prices,
 subject to hosting and production capacity; no industry-wide market figure is
 needed to decide what to do after one table.
 
+## Public benefit and price transparency — 29 December 2026 review direction
+
+The founder favors evaluating a public benefit corporation, retaining creator
+rights and bounded mission oversight while an accountable operator administers
+actual service delivery and costs. [Bluesky's public business plan](https://bsky.social/about/blog/7-05-2023-business-plan)
+and [Mark Cuban Cost Plus Drug Company, PBC](https://www.markcubancostplusdrugcompany.com/)
+illustrate open infrastructure and transparent pricing respectively. These are
+public comparisons, not partners, proposed funding sources or verified results for
+Loptr Lab. See the [Mayhem Master Plan](https://loptrlab.com/mayhem/#community-sustainability)
+and [fictional enterprise exercise](https://50ways.loptrlab.com/research/enterprise-001.html).
+No corporate formation or B Corp certification is established.
+
+Apply the Cost Plus model as a sensitivity check to the existing fictional
+$80 direct session cost. A 15% markup implies $92 gross for a full eight-seat
+session ($11.50/seat), an increment of $12 or 13.04% of gross before the
+10% fees/refunds allowance. If all eight pay, net $82.80 leaves $2.80
+contribution; if six pay, $69 gross becomes $62.10 net and a $17.90 loss.
+With a fixed $80 cost and 10% allowance, break-even gross is $88.89; cents-rounded
+minimum prices are $11.12/seat for eight paid seats, or $14.82 for six. These
+are arithmetic examples, not proposed consumer prices; do not retrofit
+the existing $15/seat comparison or assume all seats sell. The cost must include
+lawful host pay, preparation, rights and access. Extra studio overhead, actual
+refunds, taxes, payout timing and reserves are still excluded.
+
+Under a PBC proposal, a measurable public benefit report and transparent contract
+pricing complement (not replace) ordinary finance records. Track free participants,
+completed accessible tasks, documented accessibility barriers/resolutions, paid
+hours, cash contribution, repeat customers and participant-chosen exits as distinct
+measures. Separate voluntary support, restricted program funds, earned sales,
+financing, reserves and founder compensation. Never measure impact solely by revenue
+or use a nominal $1 CEO title to disguise compensation, hours or reportable
+ownership. No grant, payroll exception, self-employment benefit protection or
+offer is created.
+
 ## Cash planning and decisions
 
 For a private 12-month workbook, track opening cash, earned receipts and actual
