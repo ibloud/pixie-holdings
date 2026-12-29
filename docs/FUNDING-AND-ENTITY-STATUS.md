@@ -80,3 +80,30 @@ Independent legal and tax review remains pending. Update this record only when s
 ## Educational reconciliation — 22 December 2026
 
 The proposed [Financial records lab](FINANCIAL-RECORDS-LAB.md) demonstrates a synthetic project register, 12-month cash plan, double-entry fixture, receipts waterfall, trial balance and illustrative statements. It does not establish actual financial balances or legal entities and does not complete issue #74. Private provider exports and actual books stay in access-controlled records; no real records were used in the site fixture.
+
+
+## Proposed 2027 benefit-corporation comparison — December 29, 2026
+
+The founder's expressed direction is to explore a for-profit public benefit
+corporation with a defined public purpose and independent operating stewardship,
+not a charity or a certified B Corp by default. Minnesota [Chapter 304A](https://www.revisor.mn.gov/statutes/cite/304A/full)
+provides possible general or specific benefit-corporation routes under Chapter
+302A; [B Lab](https://www.bcorporation.net/en-us/faq/whats-difference-between-certified-b-corp-and-benefit-corporation/)
+distinguishes legal form from certification. Public comparators include
+[Bluesky](https://bsky.social/about/blog/7-05-2023-business-plan) and
+[Mark Cuban Cost Plus Drug Company, PBC](https://www.markcubancostplusdrugcompany.com/);
+neither is affiliated with this proposal. See the updated
+[hosted-play research](MAYHEM-BUSINESS-MODEL-RESEARCH.md) for a separate synthetic
+cost-plus sensitivity calculation.
+
+This is an additional structure to evaluate within existing Issue #74, not
+evidence of entity formation, registry verification, transfer of IP, tax status,
+financial statements or a fee offer. The founder could explore nonexecutive
+board input separated from day-to-day operations; disclose actual beneficial
+ownership, board and work activity, compensation, dividends, royalties and
+conflicts to qualified advisers. Corporate tax classification, payroll and
+actual benefits rules are separate determinations. No $1 founder exception,
+automatic benefit preservation or permission to evade reporting is claimed.
+Qualified review must precede any incorporation, tax election, related-party
+license, spending or compensation decision. The existing evidence boundary,
+payee reconciliation and private source-record requirements remain unchanged.
