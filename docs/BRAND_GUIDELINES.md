@@ -176,6 +176,38 @@ PR #70 is extended in place on the current main baseline, preserving the Novembe
 ## Financial-records review — 22 December 2026
 The Stewardship Desk restores the original market-game question: does the decision protect a creator and the people who made the work, or turn their gift into collateral? Wall Street's Gekko, House of Lies' Marty Kaan and American Psycho's status performance are dramatic counterexamples, not aspirational casting. Cite actors and official sources as commentary; do not copy their imagery, logos or likenesses. Reuse the existing market-floor artwork without cropping or recoloring. The index-scoped page extends the approved midnight/parchment/gold/teal palette, uses public/styles.css only, one persistent PIXIE launcher, and the shared business navigation with a financial-records entry. Use semantic tables (local scroll only), 48px controls, readable status text and no autoplay. Separate fictional USD figures from actual accounting; preserve issue #74 evidence boundaries. No payment, collection, identity data, publication or live business action occurs here. See [Financial records lab](FINANCIAL-RECORDS-LAB.md).
 
+### Business-entry action sizing — review, 31 December 2026
+
+The four introductory actions share one adaptive grid, common inherited typography,
+weight, line height and minimum 48px hit areas. Align equal-width controls in two
+columns where space supports them; allow labels to wrap and stack at narrow widths
+or enlarged text without shrinking fonts. Keep the gold primary action and existing
+secondary palette. The native desktop button opens the same existing overlay, and
+the three links keep their existing destinations. Scope this layout to the entry
+action group in `public/styles.css`; do not change other action groups or add a
+stylesheet. Source and review acceptance are separate from production and physical
+iPad/VoiceOver testing.
+
+The companion full-width Adaptive work and hardware case sections no longer
+inherit the legacy 72px section padding or the 75ch paragraph cap on their
+standalone prose. Keep the two-column entry and other intentional reading
+measures intact. Sentence links in the hardware reading paragraph use natural
+inline flow, without button-style padding; separate action/resource items retain
+generous hit areas. Keep table scroll local, the professional-supervision
+disclosure, and all links and commands unchanged. Allow long words or labels
+to wrap when text is enlarged; the review terminal input and grid tracks can
+shrink to their available width rather than forcing document-level overflow.
+
+Local Chromium review: 320, 390, 768, 1024, 1363 and 1440 CSS px at 100% and
+200% root text size (12 configurations) verified equal action widths, heights,
+text metrics, 48px minimum targets, one loaded stylesheet, full-width paragraphs,
+natural inline prose links and no document-level horizontal overflow. At
+1363px the four hero targets measure about 288×49 CSS px at 18px type; at
+320px/200% the container measures 240px and the enlarged 36px labels wrap in
+one column. The hardware repair command and native desktop keyboard
+open/close were exercised, and the three existing destinations checked.
+Physical iPad/Safari and VoiceOver acceptance remain separate.
+
 ### Shared business navigation — correction, 22 December 2026
 
 The 1363px live landing had a 134px-tall header: the brand occupied its own
