@@ -214,3 +214,8 @@ targets. At 1363px the corrected closed header measured 85px, down from the
 observed live 134px. At 320px it uses two link columns and a full-width disclosure.
 The native closed state also explicitly removes the panel from layout in the
 shared stylesheet. No physical device or protected deployment was exercised.
+
+
+## Healthy workspace research — 31 December 2026 (review only)
+
+The existing Adaptive work section gains a research card, using the existing discovery-card, table-wrap and semantic table components and the same public/styles.css. No new artwork, navigation item, device integration, health-data collection or live automation. The candidate brands, current prices and safety gates are explicitly evidence-limited. See [Hardware Research](HARDWARE-RESEARCH.md#applied-research-healthy-home-workspace-31-december-2026). The first proposed experience is opt-in quiet cues using equipment already owned, with standing optional and physical controls always retained.
